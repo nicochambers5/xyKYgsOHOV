@@ -1,0 +1,27 @@
+```python
+import random
+
+class Player:
+    def __init__(self, name, level):
+        self.name = name
+        self.level = level
+
+    def attack(self):
+        print(f"{self.name} is attacking!")
+
+    def defend(self):
+        print(f"{self.name} is defending!")
+
+players = []
+players.append(Player("Alice", 10))
+players.append(Player("Bob", 15))
+players.append(Player("Charlie", 20))
+
+random_player = random.choice(players)
+random_player.attack()
+
+for player in players:
+    player.defend()
+
+print("Battle begins!")
+```
